@@ -1,0 +1,2 @@
+Ce dossier reçoit les images et vidéos de publicité envoyées par PéniGérant.
+Les noms sont donnés automatiquement (pub_….jpg, pub_….mp4) : ne les changez pas.
