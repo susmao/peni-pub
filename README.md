@@ -23,4 +23,4 @@ Il n'y a rien à faire à la main dans ce dépôt.
 - **Settings → Pages** → *Deploy from a branch* → `main` → `/ (root)` → *Save*.
 
 Ce dépôt est visible par tous : n'y mettez jamais de clé d'accès, de mot de
-passe, ni de `google-services.json`.
+passe, ni de `google-services.json`. 
